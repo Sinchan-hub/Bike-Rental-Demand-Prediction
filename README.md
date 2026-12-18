@@ -208,7 +208,7 @@ pip install -r requirements.txt
 
 ## 👩‍💻 Author
 
-**Sonali S Shet**
+**Sinchan Birsal**
 
 Machine Learning | Python | Data Analytics
 
